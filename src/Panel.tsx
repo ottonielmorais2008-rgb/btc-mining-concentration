@@ -37,6 +37,8 @@ export function Panel({ window, title, state, onRetry }: Props) {
         const { data } = state;
         const { bars, otherCount } = groupSmallPools(data.pools, MAX_BARS);
         const majorityNames = new Set(data.majorityPools.map((p) => p.name));
+        // In a very fragmented window the majority can reach into the grouped tail.
+        if (otherCount > 0 && data.majorityCount > bars.length - 1) majorityNames.add("Other");
         const top = data.top!;
         return (
           <>
