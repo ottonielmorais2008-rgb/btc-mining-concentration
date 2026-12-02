@@ -1,6 +1,9 @@
 # Bitcoin Mining Concentration Monitor
 
 **Live demo:** https://btc-mining-concentration.vercel.app
+[![CI](https://github.com/ottonielmorais2008-rgb/btc-mining-concentration/actions/workflows/ci.yml/badge.svg)](https://github.com/ottonielmorais2008-rgb/btc-mining-concentration/actions/workflows/ci.yml)
+
+![The Bitcoin Mining Concentration Monitor, with pool shares for the last 24 hours and the last week](docs/screenshot.png)
 
 A read-only dashboard that shows which mining pools found the latest Bitcoin blocks. For the last 24 hours and the last week it charts each pool's share of blocks, raises an alert banner when a single pool is above 50%, and counts the fewest pools that together hold a majority.
 
